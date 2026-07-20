@@ -52,17 +52,10 @@ Standard RAG pipelines fail on these documents because clauses frequently refere
 ---
 
 ## 🌐 Overall Architecture
-<!-- Add image with medium-zoom target -->
-<img src="docs\image\architecture.svg" class="zoomable" alt="Diagram" width="100%" />
+<div style="width:200%; margin: auto;">
 
-<!-- Script inclusion -->
-<script src="https://cdn.jsdelivr.net/npm/medium-zoom/dist/medium-zoom.min.js"></script>
-<script>
-  medium-zoom('.zoomable', {
-    margin: 24,
-    background: '#000000b3'
-  });
-</script>
+![Overall Architecture](docs\image\architecture.svg) 
+</div>
 
 ---
 
