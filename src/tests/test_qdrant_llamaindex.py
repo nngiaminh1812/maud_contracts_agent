@@ -15,7 +15,7 @@ scroll_results = qdrant_client.scroll(
 found = False
 for record in scroll_results[0]:
     text = record.payload.get("text", "")
-    if "345 million" in text or "345,000,000" in text:
+    if "$66,000,000" in text or "$100,000,000" or "Section 8.3(a)" in text:
         print("✅ FOUND THE TEXT IN QDRANT!")
         found = True
         break
