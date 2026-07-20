@@ -216,3 +216,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# On-purpose checkpoint & cache files
+.checkpoints/
+data/contracts/*
+!data/contracts/.gitkeep

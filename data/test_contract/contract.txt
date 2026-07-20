@@ -1,0 +1,19 @@
+AGREEMENT AND PLAN OF MERGER among TechCorp, Inc. and MegaCorp LLC Dated as of July 18, 2026.
+
+TABLE OF CONTENTS
+Article I Definitions ............ 2
+Article II The Merger ............ 5
+Article III Governing Law ........ 10
+
+ARTICLE 1
+DEFINITIONS
+"Acquisition Proposal" means any offer or proposal for a merger.
+"Affiliate" means a person that directly, or indirectly controls, is controlled by, or is under common control with, a specified person.
+
+ARTICLE 2
+THE MERGER
+At the Effective Time, the Target shall be merged with and into the Purchaser. The separate corporate existence of the Target shall cease.
+
+ARTICLE 3
+GOVERNING LAW
+This Agreement shall be governed by and construed in accordance with the laws of the State of Delaware.

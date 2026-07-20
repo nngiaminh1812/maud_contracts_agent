@@ -1,0 +1,34 @@
+# --- RAG & Vector Database ---
+llama-index
+llama-index-vector-stores-qdrant
+llama-index-llms-ollama
+llama-index-embeddings-ollama
+qdrant-client
+llama-index-graph-stores-neo4j
+# --- Agentic Workflows ---
+langgraph
+langchain-ollama
+langchain-core
+
+# --- Environment & Configuration ---
+python-dotenv
+pydantic-settings==2.2.1
+pytest==8.2.2
+
+# --- Capstone Application (Dummy App & UI) ---
+fastapi
+uvicorn
+streamlit
+
+nest-asyncio
+
+# ----- Crawler DE repos ----------
+requests==2.32.3
+beautifulsoup4==4.12.3
+
+# ------- Databricks ----------
+databricks-sdk==0.28.0
+
+# ---------- Gemini ----------
+llama-index-llms-google-genai==0.9.6
+llama-index-embeddings-google-genai==0.5.1
