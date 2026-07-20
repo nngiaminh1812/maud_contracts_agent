@@ -52,9 +52,9 @@ Standard RAG pipelines fail on these documents because clauses frequently refere
 ---
 
 ## 🌐 Overall Architecture
-<div style="width:500%; margin: auto;">
+<div style="width:200%; margin: auto;">
 
-![Overall Architecture](docs/image/architecture.svg) 
+![Overall Architecture](docs/image/architecture.png) 
 </div>
 
 ---
