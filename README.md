@@ -229,8 +229,8 @@ stateDiagram-v2
     ask_clarifying_question_node --> [*]
 ```
 ### Workflow Nodes:
-* **`AgentState` Memory:** Passes the raw query, security flags, formatted database contexts, and final responses seamlessly between active nodes[cite: 9].
-* **`verify_input_node`:** Acts as the primary security gateway, using the LLM to inspect the prompt for malicious injection before allowing database access[cite: 9].
-* **`retrieve_node`:** Invokes the `MetadataFirstRetriever` to pull hybrid data from Qdrant and Neo4j based on the user's intent[cite: 9].
-* **`evaluate_context_node` (The LLM Judge):** Employs Chain of Thought reasoning to evaluate if the retrieved contract data actually contains the factual answers required by the user[cite: 9]. It applies specific legal rules (e.g., mapping generic contract pronouns like 'Parent' to query entities).
+* **`AgentState` Memory:** Passes the raw query, security flags, formatted database contexts, and final responses seamlessly between active nodes.
+* **`verify_input_node`:** Acts as the primary security gateway, using the LLM to inspect the prompt for malicious injection before allowing database access.
+* **`retrieve_node`:** Invokes the `MetadataFirstRetriever` to pull hybrid data from Qdrant and Neo4j based on the user's intent.
+* **`evaluate_context_node` (The LLM Judge):** Employs Chain of Thought reasoning to evaluate if the retrieved contract data actually contains the factual answers required by the user. It applies specific legal rules (e.g., mapping generic contract pronouns like 'Parent' to query entities).
 * **`generate_answer_node` & `ask_clarifying_question_node`:** Dynamically routes to answer generation if data is present, or gracefully requests user clarification if the data was not found.
