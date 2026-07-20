@@ -71,6 +71,12 @@ Pull images for Neo4j and Qdrant, create containers and volumes for data storage
 ```bash
 docker compose up --build -d
 ```
+Qdrant UI Dashboard:
+![qdrant-ui](docs/image/qdrant-ui.png)
+
+Neo4j Browser:
+![neo4j-browser](docs/image/neo4j-browser.png)
+
 Install necessary packages.
 ```bash
 pip install -r requirements.txt
