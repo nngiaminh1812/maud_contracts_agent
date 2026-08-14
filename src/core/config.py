@@ -35,12 +35,19 @@ class Settings(BaseSettings):
     llm_rpm_limit: int = 5
     rpm_time_window: float = 60.0
 
+    # LLM-as-a-Judge Observability & QA
+    gemini_judge_api_key: str | None = Field(default=None, validation_alias="GEMINI_JUDGE_API_KEY")
+    llm_judge_model: str = Field(default="gemini-2.5-flash", validation_alias="GEMINI_JUDGE_MODEL")
+    eval_log_file: str = "logs/eval_traces.jsonl"
+    judge_rpm_limit: int = 5
+
     # Logging
     log_level: str = "INFO"
 
-    # Directories for Checkpoints and Cache
+    # Directories for Checkpoints, Cache, and Logs
     checkpoint_dir: str = ".checkpoints"
     cache_dir: str = ".cache"
+    log_dir: str = "logs"
 
     model_config = SettingsConfigDict(
         env_file=".env",
@@ -53,3 +60,4 @@ settings = Settings()
 # Ensure persistence directories exist
 os.makedirs(settings.checkpoint_dir, exist_ok=True)
 os.makedirs(settings.cache_dir, exist_ok=True)
+os.makedirs(settings.log_dir, exist_ok=True)

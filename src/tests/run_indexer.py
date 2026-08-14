@@ -44,7 +44,7 @@ def main():
 
     logger.info(f"Total available files detected: {len(all_files)}")
     print("\n" + "="*60)
-    print(f"🔥 INITIALIZING CONTROLLED BATCH INGESTION ({len(target_files)} FILES)")
+    print(f"INITIALIZING CONTROLLED BATCH INGESTION ({len(target_files)} FILES)")
     print("="*60 + "\n")
 
     start_time = time.time()
@@ -69,17 +69,17 @@ def main():
             
             # Pause for 60 seconds before moving to the next contract, unless it is the final one
             if i < len(target_files) - 1:
-                print("\n⏳ Contract processing complete. Pausing for 60 seconds to cool down API quotas...\n")
+                print("\nContract processing complete. Pausing for 60 seconds to cool down API quotas...\n")
                 time.sleep(70)
 
         duration = time.time() - start_time
         print("\n" + "="*60)
-        print(f"✨ CONTROLLED BATCH INGESTION FINISHED")
+        print("CONTROLLED BATCH INGESTION FINISHED")
         print(f"   -> Processing Duration: {duration:.2f} seconds")
         print("="*60 + "\n")
 
     except Exception as error:
-        logger.error(f"❌ Pipeline failed during batch execution. Details: {error}", exc_info=True)
+        logger.error(f"Pipeline failed during batch execution. Details: {error}", exc_info=True)
 
     finally:
         # Force garbage collection routine to drop VRAM/RAM text cache allocations

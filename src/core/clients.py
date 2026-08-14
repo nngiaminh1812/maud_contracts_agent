@@ -91,7 +91,7 @@ class SimpleRateLimiter:
                 self.request_count = 0  # Reset counter
                 
         if should_sleep:
-            print(f"⏳ RPM limit reached ({self.max_requests} requests). Pausing for {self.period}s...")
+            print(f"RPM limit reached ({self.max_requests} requests). Pausing for {self.period}s...")
             time.sleep(self.period)
 
     async def await_wait(self):
@@ -109,7 +109,7 @@ class SimpleRateLimiter:
                 self.request_count = 0  # Reset counter
                 
         if should_sleep:
-            print(f"⏳ RPM limit reached ({self.max_requests} requests). Pausing for {self.period}s...")
+            print(f"RPM limit reached ({self.max_requests} requests). Pausing for {self.period}s...")
             await asyncio.sleep(self.period)
 
 # Initialize the global rate limiter

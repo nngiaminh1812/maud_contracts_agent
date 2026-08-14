@@ -21,7 +21,7 @@ def run_isolated_queries():
     setup_test_logging()
     
     print("="*80)
-    print("🔄 INITIALIZING BACKEND CLIENTS")
+    print("INITIALIZING BACKEND CLIENTS")
     print("="*80)
     qdrant_client, async_qdrant, neo4j_store, llm, embed_model = init_clients()
     
@@ -36,7 +36,7 @@ def run_isolated_queries():
     
     # Test 1: Definition Intent (Should route ONLY to Qdrant)
     query_1 = "What is the definition of a Company Material Adverse Effect in the Agreement and Plan of Merger?"
-    print(f"\n📝 TEST QUERY 1: {query_1}")
+    print(f"\nTEST QUERY 1: {query_1}")
     print("-" * 80)
     
     nodes_1 = retriever.retrieve(query_1)
@@ -49,7 +49,7 @@ def run_isolated_queries():
 
     # Test 2: Relational/Multi-Hop Intent (Should route to Qdrant + Neo4j)
     query_2 = "Regarding the Agreement and Plan of Merger dated September 29, 2021, what are the obligations of the Purchaser regarding the Offer Price?"
-    print(f"\n🔗 TEST QUERY 2: {query_2}")
+    print(f"\nTEST QUERY 2: {query_2}")
     print("-" * 80)
     
     nodes_2 = retriever.retrieve(query_2)

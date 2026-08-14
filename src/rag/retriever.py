@@ -257,12 +257,12 @@ class MetadataFirstRetriever(BaseRetriever):
                 anchor_ids.append(node_id)
 
         if self._is_definition_query(query_text):
-            print(f"🎯 Definition intent detected. Routing exclusively to Qdrant vector context.")
+            print("Definition intent detected. Routing exclusively to Qdrant vector context.")
             vector_nodes = vector_nodes[:self.top_k]
             vector_nodes.sort(key=lambda item: item.score or 0.0, reverse=True)
             return vector_nodes
         else:
-            print(f"🕸️ Multi-hop intent detected. Harnessing scoped anchors for Neo4j traversal.")
+            print("Multi-hop intent detected. Harnessing scoped anchors for Neo4j traversal.")
             graph_nodes = self._build_graph_summary_nodes(anchor_ids, [s for s in similarities if s is not None])
             
             vector_nodes = vector_nodes[:self.top_k]

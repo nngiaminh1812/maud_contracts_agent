@@ -16,9 +16,9 @@ found = False
 for record in scroll_results[0]:
     text = record.payload.get("text", "")
     if "$66,000,000" in text or "$100,000,000" or "Section 8.3(a)" in text:
-        print("✅ FOUND THE TEXT IN QDRANT!")
+        print("FOUND THE TEXT IN QDRANT!")
         found = True
         break
 
 if not found:
-    print("❌ TEXT IS MISSING. INGESTION FAILED.")
+    print("TEXT IS MISSING. INGESTION FAILED.")

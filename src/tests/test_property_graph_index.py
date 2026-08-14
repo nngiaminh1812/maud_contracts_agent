@@ -86,7 +86,7 @@ def run_isolated_test():
     )
     
     print("\n" + "="*60)
-    print("🚀 EXECUTING SYNCHRONIZED GRAPH AND VECTOR INGESTION")
+    print("EXECUTING SYNCHRONIZED GRAPH AND VECTOR INGESTION")
     print("="*60 + "\n")
     
     PropertyGraphIndex.from_documents(
@@ -99,7 +99,7 @@ def run_isolated_test():
     )
     
     print("\n" + "="*60)
-    print("✅ TEST PIPELINE COMPLETE")
+    print("TEST PIPELINE COMPLETE")
     print("   -> Check Qdrant collection for text embeddings and payload metadata.")
     print("   -> Check Neo4j Bloom for Acme Corporation and Beta LLC graph entities.")
     print("="*60 + "\n")

@@ -222,3 +222,9 @@ __marimo__/
 .checkpoints/
 data/contracts/*
 !data/contracts/.gitkeep
+
+# Self-learning notes & guides
+docs/self-learning/
+
+# Observability traces
+logs/

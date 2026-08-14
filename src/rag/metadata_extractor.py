@@ -346,7 +346,7 @@ def preprocess_and_section(text: str) -> list[dict]:
         # Protect termination clauses from being caught by secondary filter words
         if any(banned in heading for banned in banned_sections):
             if "termination" not in heading:
-                print(f"   -> 🗑️  Dropping boilerplate section: {article_label}")
+                print(f"   -> Dropping boilerplate section: {article_label}")
                 continue
             
         is_def = False
@@ -361,7 +361,7 @@ def preprocess_and_section(text: str) -> list[dict]:
         
         if len(full_content) > 35000 and sec_type == "ARTICLE":
             sub_sections = _split_into_subsections(content, article_label, is_def)
-            print(f"   -> ✂️  Section '{article_label}' exceeded 35,000 chars. Split into {len(sub_sections)} subsections.")
+            print(f"   -> Section '{article_label}' exceeded 35,000 chars. Split into {len(sub_sections)} subsections.")
             sections.extend(sub_sections)
         else:
             sections.append({
